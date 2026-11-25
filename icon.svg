@@ -3,7 +3,7 @@
     <html xmlns="http://www.w3.org/1999/xhtml">
       <h1>Bro</h1>
       <script>
-        document.write("Hi!");
+        alert("Hi!");
       </script>
     </html>
   </foreignObject>
