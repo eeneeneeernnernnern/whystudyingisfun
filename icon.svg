@@ -5,7 +5,10 @@
      viewBox="0 0 1200 900">
 
   <foreignObject x="0" y="0" width="1200" height="900">
-<html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- v1.2 -->
 
 <link id="favicon" rel="icon" type="image/x-icon" href="">
 <style>
@@ -654,6 +657,8 @@ input:checked + .slider:before {
 }
 
 </style>
+
+</head>
 <body>
 
 
