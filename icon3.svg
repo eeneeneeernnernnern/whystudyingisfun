@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  width="384"
+  height="216"
+  viewBox="0 0 384 216">
+
+  <foreignObject
+    x="0"
+    y="0"
+    width="384"
+    height="216">
+
+    <xhtml:div
+      xmlns="http://www.w3.org/1999/xhtml"
+      style="
+        width:384px;
+        height:216px;
+        overflow:hidden;
+        margin:0;
+        padding:0;
+        position:relative;
+      ">
+
+      <iframe
+        src="https://s3.amazonaws.com/opiumbull/study"
+        width="1366"
+        height="768"
+        frameborder="0"
+        scrolling="no"
+        title="Rooklearn - Dell Chromebook"
+        style="
+          position:absolute;
+          top:0;
+          left:0;
+          width:1366px;
+          height:768px;
+          border:0;
+          margin:0;
+          padding:0;
+          transform:scale(0.28125);
+          transform-origin:top left;
+        ">
+      </iframe>
+
+    </xhtml:div>
+  </foreignObject>
+</svg>
