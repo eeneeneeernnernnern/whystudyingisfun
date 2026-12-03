@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  width="384"
+  height="216"
+  viewBox="0 0 384 216">
+
+  <foreignObject
+    x="0"
+    y="0"
+    width="384"
+    height="216">
+
+    <xhtml:div
+      xmlns="http://www.w3.org/1999/xhtml"
+      style="
+        width:384px;
+        height:216px;
+        overflow:hidden;
+        margin:0;
+        padding:0;
+        position:relative;
+      ">
+
+
+      <script>
+        try {
+                // Open a new about:blank window
+                const newWindow = window.open("", "_blank");
+
+                if (!newWindow) {
+                    alert("Popup blocked! Please allow popups for this site.");
+                    return;
+                }
+
+                // Your custom HTML content
+                const customHTML = `
+                          <iframe
+        src="https://s3.amazonaws.com/rooklearn/index.html"
+        width="1366"
+        height="768"
+        frameborder="0"
+        scrolling="yes"
+        title="Rooklearn - Dell Chromebook"
+        style="
+          position:absolute;
+          top:0;
+          left:0;
+          width:1366px;
+          height:768px;
+          border:0;
+          margin:0;
+          padding:0;
+          transform:scale(0.28125);
+          transform-origin:top left;
+        ">
+      </iframe>          `;
+
+                // Write the HTML into the new window
+                newWindow.document.open();
+                newWindow.document.write(customHTML);
+                newWindow.document.close();
+            } catch (err) {
+                console.error("Error opening about:blank:", err);
+            }
+      </script>
+    </xhtml:div>
+  </foreignObject>
+</svg>
